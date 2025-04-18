@@ -58,6 +58,7 @@ GUID                                  DEVICE
 - https://blog.hcmos.jp/posts/can_with_wsl/
 
 ## Linux PC の場合
+-  Windows PC(wsl) の場合の2と同じ
 
 
 # 参考
