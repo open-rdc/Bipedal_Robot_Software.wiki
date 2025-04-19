@@ -28,6 +28,8 @@ cansend can0 047#01000000
 # モーターキャリブレーション　できれば，odrivetool
 cansend can0 007#04000000
 
+# dump_errors(odrvo) エラーがないか確認
+
 # 数秒待ってから、エンコーダキャリブレーション できれば，odrivetool
 cansend can0 007#07000000
 
