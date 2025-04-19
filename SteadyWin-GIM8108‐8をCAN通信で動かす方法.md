@@ -93,3 +93,22 @@ wlp3s0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
     	device interrupt 18  
 
 ```
+## USBからCANに切り替える方法
+```
+# CANの有効化
+odrv0.config.enable_can_a = True
+
+# 制御をアイドルにして動作を完全に止める
+odrv0.axis0.requested_state = AXIS_STATE_IDLE
+
+# CAN終端抵抗のオン/オフのGPIOピンの設定
+odrv0.can.config.r120_gpio_num = 5
+
+# CAN終端抵抗のオン/オフ
+odrv0.can.config.enable_r120 = True
+
+# 設定したファイルの保存
+odrv0.save_configuration()
+```
+### 参考
+- https://zenn.dev/nexis_r/articles/4697e25ca87c76?redirected=1
