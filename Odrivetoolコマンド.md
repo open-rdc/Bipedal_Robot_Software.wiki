@@ -88,3 +88,52 @@
 
 CANでアイドル状態にするコマンド id=0
 `cansend can0 007#0100000000000000`  
+
+# GIM8108-8のデフォルト設定
+```
+In [1]: odrv0.axis0.motor.config.current_lim
+Out[1]: 50.0
+
+In [2]: odrv0.axis0.controller.config.vel_limit
+Out[2]: 30.0
+
+In [3]: odrv0.axis0.controller.config.enable_torque_mode_vel_limit
+Out[3]: False
+
+In [4]: odrv0.axis0.motor.config.calibration_current
+Out[4]: 2.0
+
+In [5]: odrv0.axis0.motor.config.pole_pairs
+Out[5]: 21
+
+In [6]: odrv0.axis0.motor.config.torque_constant
+Out[6]: 0.4300000071525574
+
+In [7]: odrv0.axis0.motor.motor_thermistor.config.enabled
+Out[7]: False
+
+In [8]: odrv0.axis0.motor.motor_thermistor.config.temp_limit_lower
+Out[8]: 25.0
+
+In [9]: odrv0.axis0.motor.motor_thermistor.config.temp_limit_upper
+Out[9]: 90.0
+
+In [10]: odrv0.axis0.motor.fet_thermistor.config.enabled
+Out[10]: False
+
+In [11]: odrv0.axis0.motor.fet_thermistor.config.temp_limit_lower
+Out[11]: 25.0
+
+In [12]: odrv0.axis0.motor.fet_thermistor.config.temp_limit_upper
+Out[12]: 80.0
+
+In [13]: odrv0.axis0.controller.config.pos_gain
+Out[13]: 20.0
+
+In [14]: odrv0.axis0.controller.config.vel_gain
+Out[14]: 0.1666666716337204
+
+In [15]: odrv0.axis0.controller.config.vel_integrator_gain
+Out[15]: 0.3333333432674408
+
+```
