@@ -1,6 +1,7 @@
 ## 公式マニュアル
 - https://www.steadywin.cn/pd.jsp?id=134
 詳しくは，18ページあたり
+- https://docs.odriverobotics.com/v/latest/index.html
 
 ## Odrivetoolコマンド
 - CANのIDの確認
