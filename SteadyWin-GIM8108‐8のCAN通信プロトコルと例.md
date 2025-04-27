@@ -1,6 +1,7 @@
 ## 公式マニュアル
 - https://www.steadywin.cn/pd.jsp?id=134
 - 詳しくは，34ページあたり
+- https://docs.odriverobotics.com/v/latest/manual/can-protocol.html
 ## CAN IDの計算式
 CAN_ID = (node_id << 5) + cmd_id
 - node_id (ノードID)：モータごとのID(0~63)
