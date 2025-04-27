@@ -33,6 +33,7 @@ sudo modprobe slcan
 sudo ip link set can0 up type can bitrate 500000
 ```
 - 1000000はCAN-FDじゃないとできない
+- https://docs.odriverobotics.com/v/latest/fibre_types/com_odriverobotics_ODrive.html#ODrive.Can.Config
 ### 3. ネットワークインターフェースの確認
 ```
 ifconfig
