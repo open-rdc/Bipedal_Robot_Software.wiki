@@ -2,6 +2,7 @@
 - https://www.steadywin.cn/pd.jsp?id=134
 詳しくは，18ページあたり
 - https://docs.odriverobotics.com/v/latest/index.html
+- https://docs.odriverobotics.com/v/latest/manual/can-protocol.html#can-protocol
 
 ## Odrivetoolコマンド
 - CANのIDの確認
