@@ -38,7 +38,7 @@ cansend can0 007#07000000
 cansend can0 007#0100000000000000
 
 # 制御モード設定（Control_Mode=3, Input_Mode=3）
-cansend can0 00B#03000000 03000000
+cansend can0 00B#0300000003000000
 
 # 状態をCLOSED_LOOP_CONTROL（8）に設定
 cansend can0 007#08000000
